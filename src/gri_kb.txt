@@ -1,0 +1,204 @@
+GRI_KB:
+- GRI 302: Energy (report energy consumption, scopes, fuels vs electricity, units kWh)
+- GRI 303: Water (sources, withdrawal, recycling)
+- GRI 305: Emissions (Scope 1,2,3; CO2-eq; use emission factors)
+- GRI 306: Waste (hazardous vs non-hazardous, disposal methods)
+- GRI 403: Occupational Health & Safety (injuries, LTIFR indicators)
+- Reporting tips: Always state units, boundaries, calculation method, base year for YoY.
+GRI (Global Reporting Initiative) is the leading global framework for sustainability reporting, designed to help organizations measure and disclose their significant environmental, social, and governance (ESG) impacts in a structured, comparable way.​
+
+GRI’s purpose and role
+GRI is an independent, international non-profit that develops standards for organizations to report their most material sustainability impacts to stakeholders (regulators, investors, communities, workers, etc.).​
+
+Its mission is to make sustainability reporting as routine and comparable as financial reporting, so impacts like emissions, waste, labor practices, and human rights can be assessed and managed.​
+
+Structure of GRI Standards (2021 update)
+The Standards are modular and currently divided into: Universal Standards (GRI 1, GRI 2, GRI 3), Sector Standards (industry‑specific), and Topic Standards (e.g., energy, occupational health and safety, emissions, waste, etc.).​
+
+The 2021 revision strengthened requirements for human rights and “double materiality” (looking at how the organization impacts the environment/society, not only how ESG issues impact the company financially).​
+
+Types of GRI Standards
+Universal Standards:
+
+GRI 1: Foundation – principles, reporting requirements, and how to use the Standards.​
+
+GRI 2: General Disclosures – information about the organization, governance, policies, practices, and stakeholder engagement.​
+
+GRI 3: Material Topics – guidance on identifying, prioritizing, and managing material sustainability topics and related disclosures.​
+
+Sector Standards:
+
+Developed for sectors with high or specific impacts (e.g., oil and gas, coal, agriculture, textiles, mining; more sectors are being added).​
+
+They guide which topics are likely material for that sector and what additional disclosures may be expected (very useful for aligning industry‑level expectations).​
+
+Topic Standards:
+
+Each Standard covers one topic such as energy, water, emissions, waste, occupational health and safety, training and education, diversity, local communities, anti‑corruption, etc.​
+
+For each topic, the Standard defines: management approach disclosure (how you manage the topic) and topic‑specific indicators (quantitative and qualitative disclosures).​
+
+Materiality and reporting focus
+GRI uses “impact materiality”: an organization should report on topics where it has the most significant actual or potential impacts on the economy, environment, and people (including human rights), regardless of financial impact.​
+
+The process typically includes: identifying possible topics, engaging stakeholders, assessing significance of impacts, prioritizing topics, and then reporting using the relevant GRI Topic and Sector Standards.​
+
+How organizations use GRI in practice
+Organizations map their existing ESG/HSE/KPI data (e.g., energy consumption, GHG emissions, waste, OHS incidents, training hours) to the corresponding GRI disclosures and indicators.​
+
+They then prepare a sustainability report or integrated report “in accordance with” GRI Standards (Core or Comprehensive in older versions; under the revised structure, the focus is on meeting specific disclosures and using GRI 1–3 correctly).​
+
+Benefits for your type of work (HSEQ / GRI data projects)
+For HSE professionals, many existing metrics align directly with GRI Topic Standards, such as GRI 302 (Energy), GRI 303 (Water), GRI 305 (Emissions), GRI 306 (Waste), and GRI 403 (Occupational Health and Safety), which makes integration with plant data systems straightforward.​
+
+Using GRI helps standardize indicators across sites or business units, support external assurance or audits, and provide consistent inputs for other frameworks (e.g., CDP, TCFD, and regulatory ESG disclosures) since many organizations cross‑reference GRI in their reporting ecosystem.​
+
+If you want, the next step can be:
+
+explaining specific Standards like GRI 302, 305, or 403;
+
+showing how to build a GRI‑aligned KPI table for your MDF plant; or
+
+outlining a step‑by‑step workflow to turn raw HSE/sustainability data into a GRI‑compliant report.
+
+full information on GRI
+Global Reporting Initiative (GRI): Complete Overview
+GRI is the international independent standards organization that provides the world's most widely used framework for sustainability reporting, enabling organizations to measure, manage, and communicate their environmental, social, and economic impacts in a standardized, comparable manner.​
+
+History and Development
+GRI was developed in 1997 by the United States-based non-profits Ceres (Coalition for Environmentally Responsible Economies) and the Tellus Institute, with early support from the United Nations Environment Programme (UNEP). The initiative released its first exposure draft in 1999 and the first full version of the Sustainability Reporting Guidelines in June 2000.​
+
+In April 2002, GRI was established as an independent organization with headquarters in Amsterdam, Netherlands, where it became a Collaborating Centre of UNEP. The organization has evolved through multiple versions, with the most recent and significant being the revised Universal Standards published in October 2021, which took effect for reporting in January 2023.​
+
+Adoption and Global Reach
+GRI is now used by over 10,000 companies from more than 100 countries. According to the October 2022 KPMG Survey of Sustainability Reporting, 78% of the world's largest 250 companies (G250) and 68% of the top 100 companies in 58 countries have adopted GRI Standards for reporting. GRI is used as the reporting standard by a majority of surveyed companies across all regions globally.​
+
+Governance Structure
+GRI operates through a multi-stakeholder network that has grown from approximately 200 organizations in early 2000 to over 2,000 members by early 2002. The institutional governance structure includes:​
+
+Board of directors
+
+Stakeholder council
+
+Technical advisory committee
+
+Organizational stakeholders
+
+Secretariat
+
+The Global Sustainability Standards Board (GSSB), an independent body created by GRI, reviews and updates GRI Standards every three years.​
+
+Modular Structure of GRI Standards
+GRI Standards are designed with a modular structure to enable easier updates and adaptation. They are organized into three complementary series:​
+
+Universal Standards apply to all organizations regardless of size, sector, or geographic location. These cover core sustainability issues related to a company's impacts on the economy, society, and environment. The revised Universal Standards consist of:​
+
+GRI 1: Foundation – establishes principles, reporting requirements, and how to use the Standards
+
+GRI 2: General Disclosures – requires disclosure of organizational information, governance, policies, practices, and stakeholder engagement
+
+GRI 3: Material Topics – provides guidance on identifying, prioritizing, and managing material sustainability topics and related disclosures​
+
+Sector Standards apply to specific sectors with the highest environmental or social impacts, such as Oil and Gas, Coal, Agriculture, Aquaculture and Fishing. These standards guide which topics are likely material for each sector and define additional disclosure expectations relevant to industry-specific challenges.​
+
+Topic Standards address specific sustainability topic areas, with disclosures and indicators tailored to each topic. Common Topic Standards include:​
+
+Energy (GRI 302)
+
+Water and Effluents (GRI 303)
+
+Emissions (GRI 305)
+
+Waste (GRI 306)
+
+Occupational Health and Safety (GRI 403)
+
+Training and Education (GRI 404)
+
+Diversity and Equal Opportunity (GRI 405)
+
+Anti-Corruption (GRI 205)
+
+Biodiversity (GRI 304)
+
+Local Communities (GRI 413)
+
+Each Topic Standard contains a Management Approach Disclosure (describing how the organization manages the topic) and Topic-Specific Indicators (quantitative and qualitative measures).​
+
+Materiality and Reporting Approach
+GRI uses impact materiality, requiring organizations to report on topics where they have the most significant actual or potential impacts on the economy, environment, and people—including human rights impacts—regardless of the financial impact on the company. The materiality assessment process typically includes:​
+
+Identifying possible topics based on the organization's operations and sector
+
+Engaging stakeholders to understand their concerns and priorities
+
+Assessing the significance and scope of impacts
+
+Prioritizing material topics
+
+Reporting using relevant GRI Topic and Sector Standards
+
+ESG Metrics and Content
+GRI Standards standardize and quantify Environmental, Social, and Governance (ESG) costs and benefits from organizational activities. Examples of ESG reporting include:​
+
+Quantified CO₂ emissions and greenhouse gas impacts
+
+Working and payment conditions
+
+Financial transparency and governance
+
+Human rights practices
+
+Supply chain management
+
+Occupational health and safety performance
+
+Diversity and inclusion metrics
+
+Community and stakeholder engagement
+
+Anti-corruption and ethics programs
+
+Reporting Compliance and Registration
+Under the 2021 guidelines (mandatory as of January 2023), organizations can report either:
+
+"In accordance" with GRI – more stringent compliance with all applicable GRI Standards
+
+"In reference" to GRI – using GRI as a reference framework​
+
+Both options require notification through the GRI Standards Report Registration System. Requirement 9 of GRI 1: Foundation 2021 makes notification mandatory for organizations claiming to use GRI Standards.​
+
+Quality Assurance and Assurance
+While GRI does not provide independent verification, responsibility for report quality and accuracy rests with the reporting organization and its stakeholders. Third-party independent assurance of sustainability reports is standard practice for many large and mid-cap companies, though it can be expensive. The absence of assurance is associated with lower quality and credibility of sustainability reporting.​
+
+GRI previously maintained a publicly accessible Sustainability Disclosure Database containing over 63,000 reports spanning nearly 20 years from hundreds of companies; however, this was discontinued as of April 2021 due to maintenance overhead. Reports using GRI Standards are now accessible through individual company websites and the GRI Standards Report Registration System.​
+
+Influence and Related Standards
+GRI development has influenced and been influenced by international policies including ISO 14010, ISO 14011, ISO 14012, ISO 26000, OHSAS 18001 (now ISO 45001), International Labour Organization (ILO) core conventions, OECD Guidelines for Multinational Corporations, and UN Guiding Principles on Business and Human Rights.​
+
+European Regulatory Alignment: The European Commission's Corporate Sustainability Reporting Directive (CSRD), effective January 5, 2023, requires large companies to report on sustainability factors. GRI actively collaborated in developing the European Sustainability Reporting Standards (ESRS) to achieve interoperability between GRI's global Standards (which focus on impact materiality) and the ESRS's focus on double materiality (both how sustainability factors affect the company's finances and how the company affects society and the environment).​
+
+International Standards Board Collaboration: As of June 2023, GRI and the International Financial Reporting Standards Foundation (IFRS) aligned their efforts, with the ISSB issuing its inaugural standards (IFRS S1 and S2) for sustainability-related disclosures in capital markets, designed to work in conjunction with GRI Standards.​
+
+Key Advantages for Organizations
+Standardization and Comparability: Provides a common global language enabling stakeholders to compare sustainability performance across organizations and sectors
+
+Stakeholder Engagement: Requires organizations to identify and prioritize issues that matter most to stakeholders and the organization
+
+Transparency and Accountability: Encourages disclosure of environmental, social, and economic impacts beyond financial metrics
+
+Regulatory Alignment: Increasingly aligned with mandatory sustainability reporting regulations, especially in Europe and other jurisdictions
+
+Credibility and Trust: Use of GRI Standards, especially with independent assurance, enhances the credibility and trustworthiness of sustainability disclosures
+
+Challenges and Considerations
+Voluntary Compliance: GRI reporting remains voluntary in most jurisdictions (though increasingly mandated by regulation), allowing for selective disclosure and potential greenwashing
+
+Resource Requirements: Implementing GRI reporting requires sufficient resources, trained staff, data systems infrastructure, and often third-party assurance
+
+Ongoing Evolution: Organizations must monitor GRI updates and revisions to remain current with reporting requirements and stakeholder expectations
+
+Materiality Debate: There is ongoing discussion about how materiality should be defined and whether financial materiality (SASB approach) and impact materiality (GRI approach) should be reconciled​
+
+Practical Application for HSEQ Professionals
+For environmental, health, safety, and quality (HSEQ) professionals, GRI Standards directly align with existing HSE metrics and data systems. Key Topic Standards relevant to industrial operations include GRI 302 (Energy), GRI 303 (Water), GRI 305 (Emissions), GRI 306 (Waste), and GRI 403 (Occupational Health and Safety), making integration of plant-level HSE data with GRI disclosures a systematic and achievable process.​
